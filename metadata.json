@@ -1,0 +1,6 @@
+{
+  "name": "Al-Safwa Pure Ghee",
+  "description": "Premium Pakistani Pure Ghee e-commerce brand featuring 100% pure traditional desi ghee, direct home delivery, WhatsApp ordering, and interactive cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

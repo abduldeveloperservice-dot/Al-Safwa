@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Cinzel', serif;
+    --font-subheading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: #17221D;
+    background-color: #F8F4EA;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: 0.02em;
+  }
+
+  .font-subheading {
+    font-family: var(--font-subheading);
+  }
+}
+
+/* Custom Utilities */
+.bg-safwa-green {
+  background-color: #0B3D2E;
+}
+
+.text-safwa-green {
+  color: #0B3D2E;
+}
+
+.bg-safwa-gold {
+  background-color: #C9A227;
+}
+
+.text-safwa-gold {
+  color: #C9A227;
+}
+
+.border-safwa-gold {
+  border-color: #C9A227;
+}
+
+.bg-safwa-cream {
+  background-color: #F8F4EA;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #C9A227 0%, #F3D979 50%, #C9A227 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #C9A227 0%, #E3C55D 50%, #B88F18 100%);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(201, 162, 39, 0.2);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F4EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A227;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0B3D2E;
+}
+
